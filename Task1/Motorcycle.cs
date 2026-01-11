@@ -27,9 +27,9 @@ public class Motorcycle : Vehicle
     public override string DisplayInfo()
     {
         string s = string.Format(
-            $"Мотоцикл: {Brand} {Model} {Year}\nЦіна: {Price} грн\n" +
+            $"Мотоцикл: {Brand} {Model} {Year}\nЦіна: {Price:F2} грн\n" +
             $"Об'єм двигуна: {EngineVolume} см^3\n{HasWindshieldInfo()}\n" +
-            $"Максимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax()} грн\n");
+            $"Максимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax():F2} грн\n");
         Console.Write(s);
         return s;
     }

@@ -25,9 +25,9 @@ public class Truck : Vehicle
     public override string DisplayInfo()
     {
         string s = string.Format(
-            $"Вантажівка: {Brand} {Model} {Year}\nЦіна: {Price} грн\n" +
+            $"Вантажівка: {Brand} {Model} {Year}\nЦіна: {Price:F2} грн\n" +
             $"Вантажопідйомність: {LoadCapacity} т\nКількість осей: {NumberOfAxles}\n" +
-            $"Максимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax()} грн\n");
+            $"Максимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax():F2} грн\n");
         Console.Write(s);
         return s;
     }

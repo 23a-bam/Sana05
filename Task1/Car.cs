@@ -27,9 +27,9 @@ public class Car : Vehicle
     public override string DisplayInfo()
     {
         string s = string.Format(
-            $"Легковий автомобіль: {Brand} {Model} {Year}\nЦіна: {Price} грн\n" +
+            $"Легковий автомобіль: {Brand} {Model} {Year}\nЦіна: {Price:F2} грн\n" +
             $"Кількість дверей: {NumberOfDoors}\nТип палива: {FuelType.ToString()}" +
-            $"\nМаксимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax()} грн\n");
+            $"\nМаксимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax():F2} грн\n");
         Console.Write(s);
         return s;
     }

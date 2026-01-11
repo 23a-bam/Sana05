@@ -34,8 +34,8 @@ public class Vehicle
     public virtual string DisplayInfo()
     {
         string s = string.Format(
-            $"Транспортний засіб: {Brand} {Model} {Year}\nЦіна: {Price} грн\n" + 
-            $"Максимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax()} грн");
+            $"Транспортний засіб: {Brand} {Model} {Year}\nЦіна: {Price:F2} грн\n" + 
+            $"Максимальна швидкість: {GetMaxSpeed()} км/год\nТранспортний податок: {CalculateTax():F2} грн\n");
         Console.Write(s);
         return s;
     }
